@@ -1,4 +1,4 @@
-# When implementation is completed
+# When implementation is complete
 
 **Prerequisite:** `implement/fact-checker`; clean session
 
