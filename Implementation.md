@@ -7,7 +7,7 @@
 
 > fan out the fittest subagent to complete every step
 
-You can be also more explicit
+You can be also more explicit:
 
 > fan out the fittest subagent to complete every step:
 >   - for ordinary code: task-builder, change-executor, test-builder (and optionally frontend-builder)
