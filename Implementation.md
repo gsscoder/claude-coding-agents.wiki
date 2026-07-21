@@ -3,7 +3,7 @@
 > Understand user story XYZ from DevOps project ABC, divide it into a multiple steps;
 > wait my word to execute implementation
 
-**Prerequisite**: most of `agents/implement` + `agents/testing-quality`
+**Prerequisite**: most of `implement` and `testing-quality`
 
 > fan out the fittest subagent to complete every step
 
