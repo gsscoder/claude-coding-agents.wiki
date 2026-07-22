@@ -1,6 +1,6 @@
 # When implementation is complete
 
-**Prerequisite:** `implement/fact-checker`; **azure-devops MCP**; clean session
+**Prerequisites:** `implement/fact-checker`; **azure-devops MCP**; clean session
 
 ```
 Understand user story XYZ from the DevOps project ABC, using the fact-checker as the source of truth,
